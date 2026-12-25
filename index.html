@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Merry Christmas, Shang! 💗</title>
+<style>
+  :root{--pine:#123b32;--deep:#09251f;--cream:#fff8e9;--gold:#e8c987;--red:#9e3e42;--muted:#d9d0bd}
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#245548 0%,var(--pine) 43%,var(--deep) 100%);overflow-x:hidden}
+  .snow{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.7;background-image:radial-gradient(2px 2px at 20px 30px,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 90px 80px,#fff 99%,transparent),radial-gradient(2px 2px at 160px 140px,#fff 99%,transparent),radial-gradient(1px 1px at 230px 40px,#fff 99%,transparent);background-size:260px 190px;animation:snow 16s linear infinite}
+  @keyframes snow{to{background-position:0 190px}}
+  .wrap{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:34px 18px 56px}
+  .topline{font:11px/1.5 Arial,sans-serif;letter-spacing:2px;color:var(--gold);text-align:center}
+  h1{font-size:clamp(38px,8vw,68px);font-weight:normal;line-height:1.02;text-align:center;margin:22px 0 12px}
+  h1 em{color:var(--gold);font-weight:normal}
+  .intro{font:14px/1.8 Arial,sans-serif;color:#e6e2d7;text-align:center;max-width:420px;margin:0 auto 28px}
+  .ornament{color:var(--gold);font-size:22px;letter-spacing:10px;text-align:center;margin:10px 0 28px}
+  .scene{width:min(100%,520px);display:flex;justify-content:center;perspective:1000px;margin:8px auto 24px}
+  .envelope{position:relative;width:min(390px,90vw);height:250px;border:1px solid #d9bd7e;background:#f5e8cc;border-radius:5px;box-shadow:0 24px 60px #03140f99;cursor:pointer;transition:transform .5s;}
+  .envelope:hover{transform:translateY(-5px)}
+  .env-back{position:absolute;inset:0;background:linear-gradient(140deg,#f8edda,#e5d3ae);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+  .env-left,.env-right{position:absolute;inset:0;background:#e8d6b5}
+  .env-left{clip-path:polygon(0 0,50% 58%,0 100%)}.env-right{clip-path:polygon(100% 0,50% 58%,100% 100%)}
+  .env-bottom{position:absolute;inset:0;background:#f0dfc1;clip-path:polygon(0 100%,50% 48%,100% 100%)}
+  .flap{position:absolute;inset:0;background:linear-gradient(145deg,#fff4df,#e9d6b4);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s;z-index:4;filter:drop-shadow(0 3px 2px #8d7954)}
+  .seal{position:absolute;z-index:5;left:50%;top:53%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#f9e9c8;font-size:22px;box-shadow:0 2px 8px #55302b66;transition:opacity .3s}
+  .env-label{position:absolute;z-index:3;left:0;right:0;bottom:24px;text-align:center;color:#6c5037;font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+  .envelope.open .flap{transform:rotateX(180deg);z-index:1}.envelope.open .seal{opacity:0}.envelope.open{cursor:default}
+  .hint{font:12px Arial,sans-serif;letter-spacing:1.5px;color:#d9d0bd;text-align:center;margin:0 0 28px}
+  .letter{display:none;width:min(100%,650px);padding:clamp(26px,6vw,54px);background:linear-gradient(145deg,#fffaf0,#f4e8d3);color:#40372d;box-shadow:0 20px 70px #03140f88;border:1px solid #e7d4ae;position:relative;animation:rise .9s ease both}
+  .letter.show{display:block}
+  @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+  .letter:before{content:'✦';position:absolute;top:17px;right:22px;color:#b18b4d;font-size:20px}
+  .letter-kicker{text-align:center;color:#9e7440;font:10px Arial,sans-serif;letter-spacing:2px}
+  .letter h2{text-align:center;font-weight:normal;font-size:34px;margin:13px 0 26px;color:#315247}
+  .letter-body{font-size:17px;line-height:1.95;white-space:pre-wrap;overflow-wrap:anywhere}
+  .signoff{margin-top:28px;font-size:18px;line-height:1.8;color:#315247}
+  .heart-burst{position:fixed;inset:0;z-index:10;pointer-events:none;overflow:hidden}
+  .heart-burst span{position:absolute;left:50%;top:48%;font-size:clamp(25px,6vw,48px);opacity:0;animation:heart-pop 1.8s ease-out forwards;filter:drop-shadow(0 3px 5px #0004)}
+  @keyframes heart-pop{0%{transform:translate(-50%,-50%) scale(.2) rotate(0deg);opacity:0}12%{opacity:1}100%{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(1.25) rotate(var(--r));opacity:0}}
+  .footer{margin-top:34px;text-align:center;color:#d9d0bd;font:11px Arial,sans-serif;letter-spacing:1px}
+  .tiny-star{color:var(--gold);padding:0 8px}
+  @media(max-width:420px){.envelope{height:220px}.letter-body{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="snow"></div>
+<main class="wrap">
+  <div class="topline">December 25, 2026</div>
+  <h1>Merry Christmas,<br><em>Shang!</em></h1>
+  <p class="intro">I wish for many Christmases together! 💗<br><br>I made a little something for you. Open it when you’re ready.</p>
+  <div class="ornament">✧ &nbsp; ❄ &nbsp; ✧</div>
+  <div class="scene">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open your Christmas letter">
+      <div class="env-back"></div><div class="env-left"></div><div class="env-right"></div><div class="env-bottom"></div>
+      <div class="env-label">For Ciara · from SC</div><div class="flap"></div><div class="seal">💌</div>
+    </div>
+  </div>
+  <p class="hint" id="hint">tap to open ♡</p>
+  <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+  <article class="letter" id="letter">
+    <div class="letter-kicker">December 25, 2026</div>
+    <h2>To my love, Ciara Vian 💗</h2>
+    <div class="letter-body" id="letterText">Merry Christmas, baby! 💗
+
+I know I don't have a physical gift to give you this Christmas, and honestly, I wish I could give you something special that you deserve. But for now, I hope these words will be enough to remind you how much you mean to me. I may not have something wrapped in a box, but I have a heart full of things I want you to know.
+
+We've been together for 2 years and 8 months, and when I look back at everything we've been through, I realize just how many memories we've made. We've had happy moments, silly arguments, laughter, misunderstandings, and even moments when we struggled to understand each other. We've experienced so many things together, and every part of our story has become something I'll always carry with me.
+
+I know things haven't been easy between us. We've had our struggles, and we've reached a point where we had to face what happened between us. I know we can't just pretend that everything is okay or that the past never happened. I also know that fixing things takes more than saying sorry or saying I love you. It takes patience, understanding, effort, and consistency.
+
+But despite everything, I'm still here, willing to understand, willing to learn, and willing to work on the things that need to change. I don't want us to go back to how things used to be just for the sake of having what we had before. I want us to become better, to understand each other more, and to build something healthier than what we had.
+
+I want you to know that I still appreciate you. I appreciate your little habits, your sweetness, your kulit moments, your funny side, and even the little things you probably don't notice about yourself. I love all the different sides of you. And even on days when things aren't perfect, I hope you never forget that you are someone special to me.
+
+I'm not promising that I'll be perfect because I know I won't be. But I want to be someone who doesn't just make promises but actually puts in the effort to fulfill them. I want to show you through my actions that I'm serious about making things better. I want to listen more, understand you better, and never take the little things between us for granted.
+
+This Christmas, I don't have much to offer materialistically, but I hope you can accept this little letter as my gift to you. Every word here comes from a genuine place in my heart. I hope that someday, when you read this again, you'll remember that even during a time when things weren't easy, I still wanted to make things right.
+
+Thank you for the 2 years and 8 months, for the memories, for the laughter, and for being someone who has become such a big part of my life. Whatever it takes, I hope we continue to find reasons to choose understanding, kindness, and love.
+
+I don't know exactly what the future holds for us, but I hope we get to spend more Christmases together, make more memories, laugh at more silly things, and experience more of life side by side.
+
+You deserve to feel loved, not just during Christmas but every single day.
+
+Merry Christmas, my love. I love you, and I hope this little letter reminds you that you're still someone very special to me. 💗</div>
+    <div class="signoff">Always,<br><strong>SC</strong></div>
+  </article>
+  <div class="footer">with love, SC ♡</div>
+</main>
+<script>
+  const envelope = document.getElementById('envelope');
+  const letter = document.getElementById('letter');
+  const hint = document.getElementById('hint');
+  const heartBurst = document.getElementById('heartBurst');
+  function burstHearts(){
+    const hearts = ['💗','💖','💕','❤️','💘','💞','💓'];
+    for(let i=0;i<30;i++){
+      const heart=document.createElement('span');
+      heart.textContent=hearts[i%hearts.length];
+      const angle=(Math.PI*2*i)/30;
+      const distance=120+Math.random()*220;
+      heart.style.setProperty('--x',`${Math.cos(angle)*distance}px`);
+      heart.style.setProperty('--y',`${Math.sin(angle)*distance}px`);
+      heart.style.setProperty('--r',`${Math.random()*100-50}deg`);
+      heart.style.animationDelay=`${Math.random()*180}ms`;
+      heartBurst.appendChild(heart);
+      heart.addEventListener('animationend',()=>heart.remove());
+    }
+  }
+  function openLetter(){
+    if(envelope.classList.contains('open')) return;
+    envelope.classList.add('open');
+    burstHearts();
+    hint.textContent = '♡';
+    window.setTimeout(()=>{letter.classList.add('show'); letter.scrollIntoView({behavior:'smooth',block:'center'});},650);
+  }
+  envelope.addEventListener('click',openLetter);
+  envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+</script>
+</body>
+</html>
